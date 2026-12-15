@@ -74,5 +74,57 @@
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-49m2-RS3000/id-48516057/",
     "status": "review",
     "title": "Apartamento com sacada e churrasqueira"
+  },
+  {
+    "id": "cm-47744422",
+    "title": "Apartamento mobiliado próximo à Univali",
+    "area_m2": 40,
+    "rent": 2800,
+    "condo_fee": 420,
+    "iptu": null,
+    "amenities": [
+      "Mobiliado",
+      "Garagem",
+      "Cozinha equipada",
+      "Elevador"
+    ],
+    "curation_note": "Consulta 15/12/2026. Endereço anunciado: Júlio Wilerding, 509. Confirmar disponibilidade e IPTU.",
+    "neighborhood": "Fazenda",
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-RS2800/id-47744422/"
+  },
+  {
+    "id": "cm-49152515",
+    "title": "Apartamento compacto mobiliado",
+    "area_m2": 22,
+    "rent": 1600,
+    "condo_fee": null,
+    "iptu": null,
+    "amenities": [
+      "Mobiliado",
+      "Área de serviço"
+    ],
+    "curation_note": "Consulta 15/12/2026. Área abaixo da preferência; taxa de lixo R$11,39, água inclusa; confirmar demais taxas.",
+    "neighborhood": "Fazenda",
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-fazenda-22m2-RS1600/id-49152515/"
+  },
+  {
+    "id": "cm-48615466",
+    "title": "Apartamento amplo de um dormitório",
+    "area_m2": 64,
+    "rent": 2600,
+    "condo_fee": 220,
+    "iptu": 112,
+    "amenities": [
+      "Área de serviço"
+    ],
+    "curation_note": "Consulta 15/12/2026. Mobília e disponibilidade não confirmadas; opção secundária.",
+    "neighborhood": "Fazenda",
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-fazenda-RS2600/id-48615466/"
   }
 ]
