@@ -1,0 +1,78 @@
+[
+  {
+    "amenities": [
+      "Mobiliado"
+    ],
+    "area_m2": "35",
+    "condo_fee": "150",
+    "curation_note": "Anúncio localizado em 14/12/2026. Área abaixo da preferência; confirmar quarto separado, lavadora, periodicidade do IPTU e disponibilidade com corretor.",
+    "id": "ef6f905a-b5ab-4cd8-81d2-18271dab415c",
+    "iptu": "70",
+    "neighborhood": "Fazenda",
+    "photos": [],
+    "rent": "2500",
+    "source_url": "https://www.dreamcasa.com.br/imovel/apartamento-1-quarto-fazenda-itajai-aluguel-ap6253977",
+    "status": "review",
+    "title": "Edifício Aragon"
+  },
+  {
+    "amenities": [
+      "Varanda",
+      "Garagem",
+      "Churrasqueira",
+      "Área de serviço"
+    ],
+    "area_m2": "42",
+    "condo_fee": "250",
+    "curation_note": "Anúncio informa R$50 de IPTU e lixo juntos; total anunciado com taxas R$2500. Mobília em conclusão segundo anúncio antigo; confirmar disponibilidade e equipamentos.",
+    "id": "67affea4-016e-4788-b41e-9c3035087cd2",
+    "iptu": null,
+    "neighborhood": "Fazenda",
+    "photos": [],
+    "rent": "2200",
+    "source_url": "https://sc.mgfimoveis.com.br/apto1011suite1fazenda1aluguel1sc1itajai1apartamento1mobiliado1disponivel1para-296391578",
+    "status": "review",
+    "title": "Suíte com varanda próxima à Beira-Rio"
+  },
+  {
+    "amenities": [
+      "Mobiliado",
+      "Cozinha equipada",
+      "Área de serviço",
+      "Garagem",
+      "Terraço coletivo"
+    ],
+    "area_m2": "40",
+    "condo_fee": "350",
+    "curation_note": "Consulta 15/12/2026: locação anual, subtotal R$3650; IPTU, seguro-fiança, lavadora, luz natural e disponibilidade a confirmar. Não aceita pets. Deslocamento não verificado.",
+    "id": "9d31c8b3-8a4b-488e-bd0c-c6e4f987efe0",
+    "iptu": null,
+    "neighborhood": "Praia Brava",
+    "photos": [],
+    "rent": "3300",
+    "source_url": "https://www.imovelweb.com.br/propriedades/apartamento-mobiliado-01-dormitorio-para-locacao-3022298067.html",
+    "status": "review",
+    "title": "Residencial Santa Clara"
+  },
+  {
+    "amenities": [
+      "Cooktop",
+      "Armários planejados",
+      "Sacada",
+      "Churrasqueira",
+      "Garagem",
+      "Hobby box"
+    ],
+    "area_m2": "49",
+    "condo_fee": "584",
+    "curation_note": "Consulta 15/12/2026: subtotal R$3584; IPTU e lixo serão cobrados em 2027, valores desconhecidos. Espaço para lavadora não comprova equipamento. Confirmar mobília completa, disponibilidade e deslocamento.",
+    "id": "b738bfa9-77b7-4bd2-91bb-3020e11a7888",
+    "iptu": null,
+    "neighborhood": "Fazenda",
+    "photos": [],
+    "rent": "3000",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-49m2-RS3000/id-48516057/",
+    "status": "review",
+    "title": "Apartamento com sacada e churrasqueira"
+  }
+]
