@@ -126,5 +126,24 @@
     "photos": [],
     "status": "review",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-fazenda-RS2600/id-48615466/"
+  },
+  {
+    "id": "cm-49152375",
+    "title": "Apartamento mobiliado no Centro",
+    "neighborhood": "Centro",
+    "area_m2": 29,
+    "rent": 2800,
+    "condo_fee": 390,
+    "iptu": 20,
+    "amenities": [
+      "Mobiliado",
+      "Ar-condicionado",
+      "Elevador",
+      "Área de serviço"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-centro-57m2-RS2800/id-49152375/",
+    "curation_note": "Consulta 15/12/2026. Área útil 29 m², abaixo da preferência; confirmar quarto separado, locação anual, lavadora e disponibilidade. Anúncio atualizado em 02/12/2026."
   }
 ]
