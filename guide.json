@@ -1,26 +1,105 @@
 [
   {
     "name": "Fazenda/Beira-Rio",
-    "summary": "Vizinho do Centro e colado à Beira Rio, combina ruas residenciais com a principal via gastronômica da cidade, na Avenida Ministro Victor Konder. Locais para conhecer: La Fiora Forneria e Café (R. Lauro Muller, 935 — Fazenda); Café Picnic (Av. Min. Victor Konder, 1552 — Fazenda); Academia You Gym (Av. Osvaldo Reis, 839, sala 111 — Fazenda). Confirme funcionamento antes de visitar."
+    "summary": "Vizinho do Centro e colado à Beira Rio, combina ruas residenciais com a principal via gastronômica da cidade, na Avenida Ministro Victor Konder. Locais para conhecer: La Fiora Forneria e Café (R. Lauro Muller, 935 — Fazenda); Café Picnic (Av. Min. Victor Konder, 1552 — Fazenda); Academia You Gym (Av. Osvaldo Reis, 839, sala 111 — Fazenda). Confirme funcionamento antes de visitar.",
+    "pros": [
+      "Entorno completo para resolver a rotina a pé: supermercados, academias e restaurantes.",
+      "Beira Rio ao lado, onde a cidade caminha e pedala no fim da tarde.",
+      "Univali e Teatro Municipal ficam no bairro."
+    ],
+    "cons": [
+      "Perto das mesas da Beira Rio há movimento à noite e estacionamento disputado.",
+      "Está entre os bairros mais procurados e valorizados da cidade; as fontes não informam valores, então compare com os vizinhos."
+    ],
+    "mobility": "Citado como bairro onde a dependência do carro diminui bastante, com ciclovias. A Avenida Osvaldo Reis faz a ligação com Balneário Camboriú. As fontes não descrevem linhas de ônibus.",
+    "commerce": "Havan, Bistek e Giassi são as âncoras de abastecimento, além de academias e comércio de rua.",
+    "leisure": "Restaurantes e bares em sequência ao longo do Rio Itajaí-Açu, caminhada e pedal na Beira Rio.",
+    "noise": "Mais movimento noturno junto à Beira Rio e ruas internas de perfil residencial. As fontes não tratam de variação por temporada."
   },
   {
     "name": "Cabeçudas",
-    "summary": "Residencial à beira-mar, com casas, edifícios baixos, ruas arborizadas e mata atlântica. A praia de Cabeçudas tem águas calmas; a vizinha Atalaia é ponto tradicional do surfe. Locais para conhecer: Rico Bar e Restaurante (R. Juvêncio Tavares do Amaral, 400 — Cabeçudas). Confirme funcionamento antes de visitar."
+    "summary": "Residencial à beira-mar, com casas, edifícios baixos, ruas arborizadas e mata atlântica. A praia de Cabeçudas tem águas calmas; a vizinha Atalaia é ponto tradicional do surfe. Locais para conhecer: Rico Bar e Restaurante (R. Juvêncio Tavares do Amaral, 400 — Cabeçudas). Confirme funcionamento antes de visitar.",
+    "pros": [
+      "Ambiente calmo e rotina desacelerada, de perfil residencial.",
+      "Duas praias no bairro e orla que convida à atividade ao ar livre.",
+      "Bares e restaurantes acompanham o mar."
+    ],
+    "cons": [
+      "Pouco comércio no bairro, por desenho: o essencial se resolve no Centro ou na Fazenda.",
+      "Oferta de imóveis de perfil mais exclusivo, segundo as fontes."
+    ],
+    "mobility": "As fontes não descrevem transporte público nem ciclovias no bairro. Como compras e serviços ficam em outros bairros, vale fazer o trajeto sem carro antes de decidir.",
+    "commerce": "Densidade comercial baixa; supermercados e serviços ficam no Centro e na Fazenda.",
+    "leisure": "Praias de Cabeçudas e Atalaia, orla e bares e restaurantes à beira-mar.",
+    "noise": "Perfil tranquilo. É uma das praias de veraneio mais antigas de Santa Catarina, então vale visitar também no verão; as fontes não medem o movimento da temporada."
   },
   {
     "name": "Praia Brava",
-    "summary": "Na divisa com Balneário Camboriú, tem perfil turístico e de alto padrão: orla, beach clubs, gastronomia e vida noturna à beira-mar. Locais para conhecer: Aspas Restaurante (Av. José Medeiros Vieira, 1740 — Praia Brava); Uvva Wine Bar (R. Delfim Mário de Pádua Peixoto, 391 — Praia Brava). Confirme funcionamento antes de visitar."
+    "summary": "Na divisa com Balneário Camboriú, tem perfil turístico e de alto padrão: orla, beach clubs, gastronomia e vida noturna à beira-mar. Locais para conhecer: Aspas Restaurante (Av. José Medeiros Vieira, 1740 — Praia Brava); Uvva Wine Bar (R. Delfim Mário de Pádua Peixoto, 391 — Praia Brava). Confirme funcionamento antes de visitar.",
+    "pros": [
+      "Rotina de praia, com lazer e gastronomia concentrados na orla.",
+      "Brava Mall e restaurantes no entorno.",
+      "Infraestrutura em rápida expansão."
+    ],
+    "cons": [
+      "Infraestrutura residencial essencial mais estreita, suprida pela Fazenda e pelo Centro.",
+      "Os acessos pedem atenção na alta temporada.",
+      "Vida noturna e entretenimento servem mal a quem busca silêncio."
+    ],
+    "mobility": "As fontes alertam para os acessos na alta temporada e não descrevem transporte público. Teste o trajeto do dia a dia sem carro, em dia útil e no fim de semana.",
+    "commerce": "Gastronomia e entretenimento na orla e o Brava Mall; o essencial do dia a dia tende a ficar na Fazenda e no Centro.",
+    "leisure": "Praia, beach clubs, restaurantes e vida noturna.",
+    "noise": "É o bairro em que a temporada mais pesa: o perfil turístico e a vida noturna à beira-mar aumentam o movimento na alta temporada."
   },
   {
     "name": "Centro",
-    "summary": "O coração da cidade: comércio, bancos, serviços, escolas e vida cultural, com o Mercado Público, a Igreja Matriz e o calçadão da Beira Rio. Locais para conhecer: Smart Fit (Tv. Edmundo Heusi, 49 — Centro). Confirme funcionamento antes de visitar."
+    "summary": "O coração da cidade: comércio, bancos, serviços, escolas e vida cultural, com o Mercado Público, a Igreja Matriz e o calçadão da Beira Rio. Locais para conhecer: Smart Fit (Tv. Edmundo Heusi, 49 — Centro). Confirme funcionamento antes de visitar.",
+    "pros": [
+      "Quem mora ali faz quase tudo a pé.",
+      "Infraestrutura completa: hospital, clínicas, shopping e supermercados grandes.",
+      "Boa ligação com os outros bairros e com as saídas da cidade."
+    ],
+    "cons": [
+      "Entorno dinâmico, de uso misto: é para quem gosta de movimento.",
+      "Vale observar o tráfego nos horários de pico, recomendação das fontes para toda a cidade."
+    ],
+    "mobility": "Apontado como o bairro de mobilidade mais alta para os demais e onde quase tudo se resolve a pé. As fontes não detalham linhas de ônibus.",
+    "commerce": "Itajaí Shopping, Fort Atacadista e Angeloni, além de bancos, serviços e do Mercado Público.",
+    "leisure": "Mercado Público, Museu Histórico, Igreja Santíssimo Sacramento e o calçadão da Beira Rio.",
+    "noise": "Áreas de uso misto mantêm fluxo constante de pessoas. As fontes não tratam de variação por temporada."
   },
   {
     "name": "Vila Operária",
-    "summary": "Região consolidada, citada junto com o Centro pela grande oferta de serviços, bancos, colégios e comércio. Locais para conhecer: 24X7 Jiu-Jitsu Academy (Rua João Gaya, 345 — Vila Operária). Confirme funcionamento antes de visitar."
+    "summary": "Região consolidada, citada junto com o Centro pela grande oferta de serviços, bancos, colégios e comércio. Locais para conhecer: 24X7 Jiu-Jitsu Academy (Rua João Gaya, 345 — Vila Operária). Confirme funcionamento antes de visitar.",
+    "pros": [
+      "Citada como bairro onde a dependência do carro diminui bastante.",
+      "Clínicas especializadas concentradas na região.",
+      "Boa mobilidade para quem trabalha na área central ou precisa da BR-101."
+    ],
+    "cons": [
+      "Área de procura muito alta para locação, segundo a fonte.",
+      "As fontes trazem pouco detalhe específico do bairro; visite antes de decidir."
+    ],
+    "mobility": "A fonte destaca o estilo de vida mais a pé e o acesso à região central e à BR-101. Não há descrição de linhas de ônibus.",
+    "commerce": "Serviços, bancos, colégios, comércio e clínicas.",
+    "leisure": "As fontes consultadas não citam opções de lazer no bairro.",
+    "noise": "As fontes consultadas não tratam de ruído nem de variação por temporada neste bairro."
   },
   {
     "name": "Dom Bosco",
-    "summary": "Bairro tradicional em forte processo de verticalização e modernização, com comércio local, feiras e escolas. Locais para conhecer: CT Mapfit (R. Jacob Ardigó, 767 — Dom Bosco); Studio Power One (Rua Victor Zaguini, 359 — Dom Bosco). Confirme funcionamento antes de visitar."
+    "summary": "Bairro tradicional em forte processo de verticalização e modernização, com comércio local, feiras e escolas. Locais para conhecer: CT Mapfit (R. Jacob Ardigó, 767 — Dom Bosco); Studio Power One (Rua Victor Zaguini, 359 — Dom Bosco). Confirme funcionamento antes de visitar.",
+    "pros": [
+      "Entorno rico em comércio local, feiras e escolas.",
+      "Facilidade de transporte, segundo a fonte.",
+      "Custo por metro quadrado apontado como atrativo."
+    ],
+    "cons": [
+      "Verticalização em curso: novos prédios vizinhos podem mudar ventilação e sol do imóvel.",
+      "As fontes trazem pouco detalhe específico do bairro; visite antes de decidir."
+    ],
+    "mobility": "A fonte cita facilidade de transporte, sem detalhar linhas ou ciclovias.",
+    "commerce": "Comércio local, feiras e escolas.",
+    "leisure": "As fontes consultadas não citam opções de lazer no bairro.",
+    "noise": "As fontes não tratam de ruído. Com a verticalização em andamento, vale conferir obras vizinhas ao visitar."
   }
 ]
