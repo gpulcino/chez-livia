@@ -163,5 +163,23 @@
     "status": "review",
     "source_url": "https://sc.mgfimoveis.com.br/aluguel-apartamento-centro-itajai-mobiliado-02-quartos-01-vaga-aluguel-sc-itajai-301362244",
     "curation_note": "Consulta 16/12/2026: subtotal R$2600. Descrição informa um quarto, mas título informa dois; confirmar configuração, disponibilidade, locação anual, lavadora e taxas."
+  },
+  {
+    "id": "kenlo-KN0252-VII",
+    "title": "Kitnet mobiliada com dormitório — Dom Bosco",
+    "neighborhood": "Dom Bosco",
+    "area_m2": 35,
+    "rent": 2350,
+    "condo_fee": 100,
+    "iptu": null,
+    "amenities": [
+      "Mobiliado",
+      "Área de serviço",
+      "Portão eletrônico"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://portal.kenlo.com.br/imovel/kitnet-itajai-1-quarto-35-m/KN0252-VII",
+    "curation_note": "Consulta 16/12/2026: anúncio informa disponibilidade, quarto e sala/cozinha integradas; pacote R$2450. Confirmar separação física do quarto, contrato anual, IPTU, fotos originais e coordenadas."
   }
 ]
