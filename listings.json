@@ -145,5 +145,23 @@
     "status": "review",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-centro-57m2-RS2800/id-49152375/",
     "curation_note": "Consulta 15/12/2026. Área útil 29 m², abaixo da preferência; confirmar quarto separado, locação anual, lavadora e disponibilidade. Anúncio atualizado em 02/12/2026."
+  },
+  {
+    "id": "mgf-301362244",
+    "title": "Apartamento mobiliado próximo à Univali — 48 m²",
+    "neighborhood": "Fazenda",
+    "area_m2": 48,
+    "rent": 2300,
+    "condo_fee": 300,
+    "iptu": null,
+    "amenities": [
+      "Mobiliado",
+      "Área de serviço",
+      "Garagem rotativa"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://sc.mgfimoveis.com.br/aluguel-apartamento-centro-itajai-mobiliado-02-quartos-01-vaga-aluguel-sc-itajai-301362244",
+    "curation_note": "Consulta 16/12/2026: subtotal R$2600. Descrição informa um quarto, mas título informa dois; confirmar configuração, disponibilidade, locação anual, lavadora e taxas."
   }
 ]
