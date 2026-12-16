@@ -184,5 +184,40 @@
     "status": "review",
     "source_url": "https://portal.kenlo.com.br/imovel/kitnet-itajai-1-quarto-35-m/KN0252-VII",
     "curation_note": "Consulta 16/12/2026: anúncio informa disponibilidade, quarto e sala/cozinha integradas; pacote R$2450. Confirmar separação física do quarto, contrato anual, IPTU, fotos originais e coordenadas. Revisão 16/12/2026: duas fotos do anúncio abertas e inspecionadas; sala/cozinha e acesso a outro cômodo visíveis. URLs externas podem expirar."
+  },
+  {
+    "id": "nice-1985",
+    "title": "Apartamento mobiliado a 50 m do mar",
+    "neighborhood": "Cabeçudas",
+    "area_m2": 50,
+    "rent": 3500,
+    "condo_fee": null,
+    "iptu": 200,
+    "amenities": [
+      "Mobiliado",
+      "Área de serviço",
+      "Garagem para moto"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.niceimoveis.com.br/imovel/1985/alugar/apartamento/itajai/cabecudas",
+    "curation_note": "Consulta 16/12/2026: aluguel e IPTU anunciados; subtotal R$3700 se IPTU mensal. Confirmar periodicidade, condomínio, contrato anual, disponibilidade, fotos e coordenadas."
+  },
+  {
+    "id": "cm-45430416",
+    "title": "Apartamento na Rua Juvenal Garcia",
+    "neighborhood": "Centro",
+    "area_m2": 40,
+    "rent": 2000,
+    "condo_fee": 280,
+    "iptu": 50,
+    "amenities": [
+      "Armários",
+      "Interfone"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-centro-60m2-RS2000/id-45430416/",
+    "curation_note": "Consulta 16/12/2026: locação anual, total anunciado R$2330, dez fotos anunciadas não inspecionadas. Descrição contraditória sobre mobília completa; confirmar quarto separado, disponibilidade e coordenadas. Rua Juvenal Garcia, 84."
   }
 ]
