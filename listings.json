@@ -88,9 +88,11 @@
       "Cozinha equipada",
       "Elevador"
     ],
-    "curation_note": "Consulta 15/12/2026. Endereço anunciado: Júlio Wilerding, 509. Confirmar disponibilidade e IPTU.",
+    "curation_note": "Consulta 15/12/2026. Endereço anunciado: Júlio Wilerding, 509. Confirmar disponibilidade e IPTU. Revisão 17/12/2026: anúncio acessível, subtotal R$3220, foto da sala/cozinha inspecionada; disponibilidade efetiva não confirmada.",
     "neighborhood": "Fazenda",
-    "photos": [],
+    "photos": [
+      "https://www.chavesnamao.com.br/imn/0850x0450/N/60/imoveis/128781/47744422/sc-itajai-fazenda-julio-wilerding-apartamento-para-alugar-1-quarto-6ad0962e-1.jpg"
+    ],
     "status": "review",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-RS2800/id-47744422/"
   },
