@@ -221,5 +221,44 @@
     "status": "review",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-centro-60m2-RS2000/id-45430416/",
     "curation_note": "Consulta 16/12/2026: locação anual, total anunciado R$2330, dez fotos anunciadas não inspecionadas. Descrição contraditória sobre mobília completa; confirmar quarto separado, disponibilidade e coordenadas. Rua Juvenal Garcia, 84."
+  },
+  {
+    "id": "mercedes-MI20700104",
+    "title": "Villa TP — apartamento mobiliado",
+    "neighborhood": "Centro",
+    "area_m2": 40,
+    "rent": 3000,
+    "condo_fee": null,
+    "iptu": null,
+    "amenities": [
+      "Mobiliado",
+      "Garagem",
+      "Internet"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.mercedesimoveis.com.br/imoveis/locacao/anuncio/apartamento-1-quartos-centro-itajai-sc-mi20700104",
+    "curation_note": "Consulta 17/12/2026: anúncio indexado informa Rua Tijucas, 239, um quarto e pacote R$3000 com taxas inclusas; FAQ contradiz inclusão e estima R$3375 com seguro-fiança. Confirmar taxas, contrato anual, separação do quarto, disponibilidade, fotos e coordenadas."
+  },
+  {
+    "id": "cm-49871856",
+    "title": "Apartamento mobiliado e decorado com suíte",
+    "neighborhood": "Fazenda",
+    "area_m2": 49,
+    "rent": 3000,
+    "condo_fee": 395,
+    "iptu": 33,
+    "amenities": [
+      "Mobiliado",
+      "Sacada",
+      "Área de serviço",
+      "Garagem",
+      "Ar-condicionado",
+      "Piscina"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-79m2-RS3000/id-49871856/",
+    "curation_note": "Consulta 17/12/2026: anúncio indexado recentemente, suíte e sala descritas, subtotal R$3428 mais lixo R$28,60 = R$3456,60. Portal classifica Fazenda, descrição informa Centro. Confirmar bairro, contrato anual, disponibilidade, fotos e coordenadas."
   }
 ]
