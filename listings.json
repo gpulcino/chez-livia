@@ -260,5 +260,23 @@
     "status": "review",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-79m2-RS3000/id-49871856/",
     "curation_note": "Consulta 17/12/2026: anúncio indexado recentemente, suíte e sala descritas, subtotal R$3428 mais lixo R$28,60 = R$3456,60. Portal classifica Fazenda, descrição informa Centro. Confirmar bairro, contrato anual, disponibilidade, fotos e coordenadas."
+  },
+  {
+    "id": "cm-47230002",
+    "title": "Edifício Leonardo da Vinci",
+    "neighborhood": "Centro",
+    "area_m2": 40,
+    "rent": 2700,
+    "condo_fee": null,
+    "iptu": null,
+    "amenities": [
+      "Mobiliado",
+      "Garagem",
+      "Lavanderia coletiva"
+    ],
+    "photos": [],
+    "status": "review",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-centro-60m2-RS2800/id-47230002/",
+    "curation_note": "Consulta 18/12/2026: imobiliária I3, referência AP8231/2435241, anuncia locação anual e pacote R$3122 (aluguel R$2700); portal secundário informa R$2800 + R$420. Confirmar valores, disponibilidade, separação física do quarto, fotos e coordenadas. Fonte primária: https://i3imobiliaria.com.br/imoveis/aluguel/apartamento/itajai/bairro-centro"
   }
 ]
