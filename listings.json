@@ -44,14 +44,14 @@
     ],
     "area_m2": "40",
     "condo_fee": "350",
-    "curation_note": "Consulta 15/12/2026: locação anual, subtotal R$3650; IPTU, seguro-fiança, lavadora, luz natural e disponibilidade a confirmar. Não aceita pets. Deslocamento não verificado.",
+    "curation_note": "Consulta 15/12/2026: locação anual, subtotal R$3650; IPTU, seguro-fiança, lavadora, luz natural e disponibilidade a confirmar. Não aceita pets. Deslocamento não verificado. Revisão 19/12/2026: retirado da vitrine até inspeção das fotos originais e validação dos requisitos. Link individual acessível, locação anual anunciada; disponibilidade não confirmada.",
     "id": "9d31c8b3-8a4b-488e-bd0c-c6e4f987efe0",
     "iptu": null,
     "neighborhood": "Praia Brava",
     "photos": [],
     "rent": "3300",
     "source_url": "https://www.imovelweb.com.br/propriedades/apartamento-mobiliado-01-dormitorio-para-locacao-3022298067.html",
-    "status": "review",
+    "status": "draft",
     "title": "Residencial Santa Clara"
   },
   {
@@ -236,9 +236,9 @@
       "Internet"
     ],
     "photos": [],
-    "status": "review",
+    "status": "draft",
     "source_url": "https://www.mercedesimoveis.com.br/imoveis/locacao/anuncio/apartamento-1-quartos-centro-itajai-sc-mi20700104",
-    "curation_note": "Consulta 17/12/2026: anúncio indexado informa Rua Tijucas, 239, um quarto e pacote R$3000 com taxas inclusas; FAQ contradiz inclusão e estima R$3375 com seguro-fiança. Confirmar taxas, contrato anual, separação do quarto, disponibilidade, fotos e coordenadas."
+    "curation_note": "Consulta 17/12/2026: anúncio indexado informa Rua Tijucas, 239, um quarto e pacote R$3000 com taxas inclusas; FAQ contradiz inclusão e estima R$3375 com seguro-fiança. Confirmar taxas, contrato anual, separação do quarto, disponibilidade, fotos e coordenadas. Revisão 19/12/2026: retirado da vitrine até inspeção das fotos originais e validação dos requisitos. Consulta direta falhou; indisponibilidade não comprovada."
   },
   {
     "id": "cm-49871856",
@@ -257,9 +257,9 @@
       "Piscina"
     ],
     "photos": [],
-    "status": "review",
+    "status": "draft",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-79m2-RS3000/id-49871856/",
-    "curation_note": "Consulta 17/12/2026: anúncio indexado recentemente, suíte e sala descritas, subtotal R$3428 mais lixo R$28,60 = R$3456,60. Portal classifica Fazenda, descrição informa Centro. Confirmar bairro, contrato anual, disponibilidade, fotos e coordenadas."
+    "curation_note": "Consulta 17/12/2026: anúncio indexado recentemente, suíte e sala descritas, subtotal R$3428 mais lixo R$28,60 = R$3456,60. Portal classifica Fazenda, descrição informa Centro. Confirmar bairro, contrato anual, disponibilidade, fotos e coordenadas. Revisão 19/12/2026: retirado da vitrine até inspeção das fotos originais e validação dos requisitos. Consulta direta falhou; indisponibilidade não comprovada."
   },
   {
     "id": "cm-47230002",
@@ -267,7 +267,7 @@
     "neighborhood": "Centro",
     "area_m2": 40,
     "rent": 2700,
-    "condo_fee": null,
+    "condo_fee": 420,
     "iptu": null,
     "amenities": [
       "Mobiliado",
@@ -275,8 +275,8 @@
       "Lavanderia coletiva"
     ],
     "photos": [],
-    "status": "review",
-    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-centro-60m2-RS2800/id-47230002/",
-    "curation_note": "Consulta 18/12/2026: imobiliária I3, referência AP8231/2435241, anuncia locação anual e pacote R$3122 (aluguel R$2700); portal secundário informa R$2800 + R$420. Confirmar valores, disponibilidade, separação física do quarto, fotos e coordenadas. Fonte primária: https://i3imobiliaria.com.br/imoveis/aluguel/apartamento/itajai/bairro-centro"
+    "status": "draft",
+    "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-centro-60m2-RS2700/id-47230002/",
+    "curation_note": "Consulta 18/12/2026: imobiliária I3, referência AP8231/2435241, anuncia locação anual e pacote R$3122 (aluguel R$2700); portal secundário informa R$2800 + R$420. Confirmar valores, disponibilidade, separação física do quarto, fotos e coordenadas. Fonte primária: https://i3imobiliaria.com.br/imoveis/aluguel/apartamento/itajai/bairro-centro Revisão 19/12/2026: retirado da vitrine até inspeção das fotos originais e validação dos requisitos. Link individual acessível, locação anual anunciada, subtotal R$3120; disponibilidade sujeita a consulta."
   }
 ]
