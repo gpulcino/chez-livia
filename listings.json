@@ -65,14 +65,14 @@
     ],
     "area_m2": "49",
     "condo_fee": "584",
-    "curation_note": "Consulta 15/12/2026: subtotal R$3584; IPTU e lixo serão cobrados em 2027, valores desconhecidos. Espaço para lavadora não comprova equipamento. Confirmar mobília completa, disponibilidade e deslocamento. Revisão 19/12/2026: Retirado da vitrine por curadoria: metragem, mobília completa ou configuração do dormitório insuficiente ou não comprovada.",
+    "curation_note": "Consulta 15/12/2026: subtotal R$3584; IPTU e lixo serão cobrados em 2027, valores desconhecidos. Espaço para lavadora não comprova equipamento. Confirmar mobília completa, disponibilidade e deslocamento. Revisão 19/12/2026: Retirado da vitrine por curadoria: metragem, mobília completa ou configuração do dormitório insuficiente ou não comprovada. Revisão 22/12/2026: portal informa explicitamente imóvel vendido/alugado ou indisponível.",
     "id": "b738bfa9-77b7-4bd2-91bb-3020e11a7888",
     "iptu": null,
     "neighborhood": "Fazenda",
     "photos": [],
     "rent": "3000",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-49m2-RS3000/id-48516057/",
-    "status": "draft",
+    "status": "archived",
     "title": "Apartamento com sacada e churrasqueira"
   },
   {
