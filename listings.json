@@ -123,10 +123,10 @@
     "amenities": [
       "Área de serviço"
     ],
-    "curation_note": "Consulta 15/12/2026. Mobília e disponibilidade não confirmadas; opção secundária. Revisão 19/12/2026: Retirado da vitrine por curadoria: metragem, mobília completa ou configuração do dormitório insuficiente ou não comprovada.",
+    "curation_note": "Consulta 15/12/2026. Mobília e disponibilidade não confirmadas; opção secundária. Revisão 19/12/2026: Retirado da vitrine por curadoria: metragem, mobília completa ou configuração do dormitório insuficiente ou não comprovada. Revisão 24/12/2026: anúncio individual informa explicitamente imóvel vendido/alugado ou indisponível.",
     "neighborhood": "Fazenda",
     "photos": [],
-    "status": "draft",
+    "status": "archived",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-sc-itajai-fazenda-RS2600/id-48615466/"
   },
   {
@@ -257,9 +257,9 @@
       "Piscina"
     ],
     "photos": [],
-    "status": "draft",
+    "status": "archived",
     "source_url": "https://www.chavesnamao.com.br/imovel/apartamento-para-alugar-1-quarto-com-garagem-sc-itajai-fazenda-79m2-RS3000/id-49871856/",
-    "curation_note": "Consulta 17/12/2026: anúncio indexado recentemente, suíte e sala descritas, subtotal R$3428 mais lixo R$28,60 = R$3456,60. Portal classifica Fazenda, descrição informa Centro. Confirmar bairro, contrato anual, disponibilidade, fotos e coordenadas. Revisão 19/12/2026: retirado da vitrine até inspeção das fotos originais e validação dos requisitos. Consulta direta falhou; indisponibilidade não comprovada."
+    "curation_note": "Consulta 17/12/2026: anúncio indexado recentemente, suíte e sala descritas, subtotal R$3428 mais lixo R$28,60 = R$3456,60. Portal classifica Fazenda, descrição informa Centro. Confirmar bairro, contrato anual, disponibilidade, fotos e coordenadas. Revisão 19/12/2026: retirado da vitrine até inspeção das fotos originais e validação dos requisitos. Consulta direta falhou; indisponibilidade não comprovada. Revisão 24/12/2026: anúncio individual informa explicitamente imóvel vendido/alugado ou indisponível."
   },
   {
     "id": "cm-47230002",
